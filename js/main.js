@@ -193,27 +193,42 @@
   const m = location.hash.match(/^#project-(.+)$/);
   if (m) openCase(m[1]);
 
-  /* ---------- Contact form (FormSubmit AJAX, email fallback) ---------- */
+  /* ---------- Contact form (FormSubmit, standard POST) ----------
+     The form posts to formsubmit.co, which emails the message to
+     m.zulfitri03@gmail.com and then returns the visitor here with ?sent=1.
+     The very first message triggers a one-time "Activate Form" email
+     from FormSubmit; click it once to start receiving messages. */
   const form = $('#contactForm'), btn = $('#formBtn'), status = $('#formStatus');
-  const EMAIL = 'm.zulfitri03@gmail.com';
-  const setStatus = (msg, cls) => { status.innerHTML = msg; status.className = 'form__status ' + (cls || ''); };
-  form.addEventListener('submit', async e => {
-    e.preventDefault();
+  const setStatus = (msg, cls) => { status.textContent = msg; status.className = 'form__status ' + (cls || ''); };
+
+  const params = new URLSearchParams(location.search);
+  if (params.get('sent') === '1') {
+    setStatus('Thank you. Your message has been sent, and I will reply by email.', 'ok');
+    history.replaceState(null, '', location.pathname + '#contact');
+    setTimeout(() => { const c = $('#contact'); c && c.scrollIntoView({ block: 'start' }); }, 50);
+  }
+
+  form.addEventListener('submit', e => {
     const fields = ['name', 'email', 'subject', 'message'].map(n => form.elements[n]);
     let ok = true;
-    fields.forEach(f => { const bad = !f.value.trim() || (f.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.value)); f.classList.toggle('invalid', bad); f.setAttribute('aria-invalid', bad); if (bad) ok = false; });
-    if (!ok) { setStatus('Please complete every field with a valid email address.', 'err'); fields.find(f => f.classList.contains('invalid')).focus(); return; }
-    if (form.elements._honey.value) return;
-    const data = Object.fromEntries(new FormData(form));
-    btn.disabled = true; btn.textContent = 'Sending…'; setStatus('');
-    try {
-      const r = await fetch(`https://formsubmit.co/ajax/${EMAIL}`, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
-      const j = await r.json().catch(() => ({}));
-      if (!r.ok || j.success === 'false' || j.success === false) throw new Error(j.message || 'Send failed');
-      form.reset(); setStatus('Thank you. Your message has been sent.', 'ok');
-    } catch (err) {
-      const href = `mailto:${EMAIL}?subject=${encodeURIComponent(data.subject)}&body=${encodeURIComponent(`${data.message}\n\n— ${data.name} (${data.email})`)}`;
-      setStatus(`Your message could not be sent from this page. <a href="${href}">Email it instead</a> or write to ${EMAIL}.`, 'err');
-    } finally { btn.disabled = false; btn.textContent = 'Send message'; }
+    fields.forEach(f => {
+      const bad = !f.value.trim() || (f.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.value.trim()));
+      f.classList.toggle('invalid', bad); f.setAttribute('aria-invalid', bad); if (bad) ok = false;
+    });
+    if (!ok) {
+      e.preventDefault();
+      setStatus('Please complete every field with a valid email address.', 'err');
+      fields.find(f => f.classList.contains('invalid')).focus();
+      return;
+    }
+    if (form.elements._honey.value) { e.preventDefault(); return; } // bot
+    form.elements._next.value = location.origin + location.pathname + '?sent=1';
+    form.elements._replyto.value = form.elements.email.value.trim();
+    form.elements._subject.value = 'Portfolio message: ' + form.elements.subject.value.trim();
+    btn.disabled = true; btn.textContent = 'Sending…';
+    setStatus('');
+    // let the browser submit the form normally
   });
+  // re-enable the button if the visitor comes back with the Back button
+  addEventListener('pageshow', () => { btn.disabled = false; btn.textContent = 'Send message'; });
 })();
