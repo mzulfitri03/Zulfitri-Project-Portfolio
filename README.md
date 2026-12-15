@@ -1,6 +1,7 @@
 # Muhamad Zulfitri Sufian — Engineering Portfolio
 
-Live address: https://muhamadzulfitriportfolio.com
+Live address: https://mzulfitri03.github.io/Zulfitri-Project-Portfolio/
+(Custom domain muhamadzulfitriportfolio.com to be connected later.)
 
 Static website (HTML/CSS/JS, no build step). Deploy by uploading this folder to
 GitHub Pages, Netlify, Vercel or any web host.
