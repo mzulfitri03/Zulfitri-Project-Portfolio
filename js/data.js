@@ -162,7 +162,7 @@ window.PORTFOLIO = {
       listFit: 'portrait',
       chapters: [
         { t: 'Market study and field research', d: 'Interviews with an IoT hydroponics agripreneur in Muar and an aquaponics practitioner in Kota Bharu, plus an online survey.', imgs: [img('aqua-field-visit-1', 'Field interview at Dimpian Agro Farm, Muar'), img('aqua-field-visit-2', 'Field interview with Abe Peraih, Kota Bharu'), img('aqua-survey-1', 'Online survey results (1/3)'), img('aqua-survey-2', 'Online survey results (2/3)'), img('aqua-survey-3', 'Online survey results (3/3)')] },
-        { t: 'System design', d: 'System block diagram, hardware and software scope, and the development flow from setup to data collection.', imgs: [img('aqua-block-diagram', 'System block diagram: sensors, STM32F446RE, ESP32 Wi-Fi and Blynk'), img('aqua-hardware', 'Hardware scope: ESP32, pH, temperature and TDS sensors'), img('aqua-software', 'Software scope: Arduino IDE and Blynk'), img('aqua-methodology', 'Methodology flowchart')] },
+        { t: 'System design', d: 'Early concept sketch of the vertical rack, then the system block diagram, hardware and software scope, and the development flow.', imgs: [img('aqua-design-sketch', 'Early concept sketch: rack (iron/plastic) with planting trays, water pipe and wiring, pump, and the aquarium tank at the base'), img('aqua-block-diagram', 'System block diagram: sensors, STM32F446RE, ESP32 Wi-Fi and Blynk'), img('aqua-hardware', 'Hardware scope: ESP32, pH, temperature and TDS sensors'), img('aqua-software', 'Software scope: Arduino IDE and Blynk'), img('aqua-methodology', 'Methodology flowchart')] },
       ],
     },
     {
