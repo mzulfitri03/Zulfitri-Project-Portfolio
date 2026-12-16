@@ -33,6 +33,7 @@
         <p class="feature__cat">${esc(p.category)}</p>
         <h3>${esc(p.title)}</h3>
         <p class="feature__sum">${esc(p.summary)}</p>
+        ${p.highlight ? `<p class="feature__flag"><span>${esc(p.highlight.label)}</span>${esc(p.highlight.card)}</p>` : ''}
         ${p.stats ? `<div class="feature__stats">${p.stats.map(s => `<div><b>${esc(s.v)}</b><span>${esc(s.l)}</span></div>`).join('')}</div>` : ''}
         <p class="feature__tech"><b>Technologies:</b> ${p.tech.map(esc).join(', ')}</p>
         <div class="feature__links">
@@ -79,6 +80,7 @@
         <button class="cs__lead" data-lb="case" data-idx="0" aria-label="Enlarge: ${esc(p.lead.caption)}"><img src="${p.lead.src}" alt="${esc(p.lead.caption)}"></button>
         <p class="cs__cap">${esc(p.lead.caption)}</p>
       </div>
+      ${p.highlight ? `<section class="wrap hl"><div class="hl__in"><div class="hl__text"><p class="hl__label">${esc(p.highlight.label)}</p><h2>${esc(p.highlight.title)}</h2><p>${esc(p.highlight.text)}</p><p class="hl__fig"><b>${esc(p.highlight.figure)}</b><span>${esc(p.highlight.figureLabel)}</span></p></div><button class="hl__img" data-photo="${p.highlight.image.src}" data-caption="${esc(p.highlight.image.caption)}" aria-label="Enlarge: research project announcement"><img src="${p.highlight.image.src}" alt="${esc(p.highlight.image.caption)}" loading="lazy"></button></div></section>` : ''}
       ${sec('Introduction', `${p.stats ? `<div class="cs__stats">${p.stats.map(s => `<div><b>${esc(s.v)}</b><span>${esc(s.l)}</span></div>`).join('')}</div>` : ''}<p>${esc(p.overview)}</p>`)}
       ${sec('Problem', `<ul>${li(p.problem)}</ul>`)}
       ${sec('Objectives &amp; technologies', `<ol>${li(p.objectives)}</ol><div class="cs__two" style="margin-top:2rem"><div><h3>Hardware</h3><ul>${li(p.components.hardware)}</ul></div><div><h3>Software</h3><ul>${li(p.components.software)}</ul></div></div><h3 style="font-size:.95rem;margin:1.8rem 0 .6rem">Technologies</h3><ul class="cs__tech">${li(p.tech)}</ul>`)}
