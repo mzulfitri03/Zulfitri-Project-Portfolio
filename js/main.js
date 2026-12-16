@@ -24,7 +24,7 @@
 
   $('#featured').innerHTML = featured.map((p, i) => `
     <article class="feature ${i % 2 ? 'feature--flip' : ''} reveal">
-      <button class="feature__media ${p.listFit === 'contain' ? 'feature__media--contain' : ''}" data-open="${p.id}" aria-label="Open case study: ${esc(p.title)}">
+      <button class="feature__media ${p.listFit ? 'feature__media--' + p.listFit : ''}" data-open="${p.id}" aria-label="Open case study: ${esc(p.title)}">
         <img src="${p.listImage.src}" alt="${esc(p.listImage.caption)}" loading="lazy" width="1600" height="1200">
       </button>
       <div class="feature__text">

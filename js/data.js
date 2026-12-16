@@ -148,20 +148,21 @@ window.PORTFOLIO = {
         { c: 'Keeping water-quality parameters stable for both fish and plants.', s: 'Continuous sensor calibration and threshold tuning for the automated control loop.' },
       ],
       results: [
+        'Built and exhibited a working vertical aquaponics prototype at INOTEK (booth IDP36), with lettuce growing on the top tier and the sensor electronics mounted on the rack.',
         'Market study: online survey and two practitioner interviews supported the need for automated, space-efficient urban farming.',
         'Recognition: the resume lists a Gold Award at FTKEK INOTEK (Integration Design Project) Series 2 and 2nd Runner Up at INOTEK 2025.',
         'Measured sensor or growth results are not included in the uploaded documents.',
       ],
       limitations: [
-        'The uploaded slides cover the proposal and market study; photos of the finished build and measured results are not yet included.',
+        'Measured sensor readings and plant-growth results are not yet included on this page.',
         'Nitrate and ammonia, which practitioners highlighted as important, are not measured directly; TDS is used as a nutrient indicator.',
       ],
-      lead: img('aqua-block-diagram', 'System block diagram: sensors, STM32F446RE, ESP32 Wi-Fi and Blynk'),
-      listImage: img('aqua-field-visit-1', 'Field interview at Dimpian Agro Farm, Muar'),
-      listFit: 'contain',
+      lead: img('aqua-prototype-inotek', 'Working prototype on display at INOTEK (booth IDP36)'),
+      listImage: img('aqua-prototype-inotek', 'Working prototype on display at INOTEK (booth IDP36)'),
+      listFit: 'portrait',
       chapters: [
         { t: 'Market study and field research', d: 'Interviews with an IoT hydroponics agripreneur in Muar and an aquaponics practitioner in Kota Bharu, plus an online survey.', imgs: [img('aqua-field-visit-1', 'Field interview at Dimpian Agro Farm, Muar'), img('aqua-field-visit-2', 'Field interview with Abe Peraih, Kota Bharu'), img('aqua-survey-1', 'Online survey results (1/3)'), img('aqua-survey-2', 'Online survey results (2/3)'), img('aqua-survey-3', 'Online survey results (3/3)')] },
-        { t: 'System design', d: 'Hardware and software scope, and the development flow from setup to data collection.', imgs: [img('aqua-hardware', 'Hardware scope: ESP32, pH, temperature and TDS sensors'), img('aqua-software', 'Software scope: Arduino IDE and Blynk'), img('aqua-methodology', 'Methodology flowchart')] },
+        { t: 'System design', d: 'System block diagram, hardware and software scope, and the development flow from setup to data collection.', imgs: [img('aqua-block-diagram', 'System block diagram: sensors, STM32F446RE, ESP32 Wi-Fi and Blynk'), img('aqua-hardware', 'Hardware scope: ESP32, pH, temperature and TDS sensors'), img('aqua-software', 'Software scope: Arduino IDE and Blynk'), img('aqua-methodology', 'Methodology flowchart')] },
       ],
     },
     {
