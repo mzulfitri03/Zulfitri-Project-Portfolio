@@ -296,3 +296,11 @@ html[data-mode=dark] .fig button,html[data-mode=dark] .cs__lead,html[data-mode=d
 html[data-mode=dark] .feature__media--contain img{background:var(--surface)}
 .nav__tools{order:3}
 @media (min-width:921px){.nav__menu{margin-left:auto}}
+
+/* Experience photo */
+.xp__body--photo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,200px);gap:1.8rem;align-items:start}
+.xp__photo button{display:block;width:100%;padding:0;border:1px solid var(--line-2);border-radius:4px;overflow:hidden;cursor:zoom-in;background:var(--surface)}
+.xp__photo img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 40%;transition:transform .4s ease}
+.xp__photo button:hover img{transform:scale(1.03)}
+.xp__photo figcaption{font-size:.8rem;color:var(--muted);margin-top:.5rem;line-height:1.4}
+@media (max-width:760px){.xp__body--photo{grid-template-columns:1fr}.xp__photo{max-width:240px}}

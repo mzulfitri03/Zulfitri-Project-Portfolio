@@ -211,6 +211,7 @@ window.PORTFOLIO = {
         'Created technical tutorial videos for customer onboarding, cutting repetitive configuration enquiries by about 4 hours a week.',
       ],
       tags: ['AutoCount', 'Hardware', 'Networking', 'RJ45', 'TP-Link VIGI / Omada'],
+      photo: img('internship-solveit', 'Internship at Solveit Innovation, Kelantan'),
     },
     {
       role: 'Industrial Automation & PLC Programming Training',

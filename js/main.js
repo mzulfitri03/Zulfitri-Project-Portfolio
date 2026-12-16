@@ -13,7 +13,7 @@
 
   $('#skills-list').innerHTML = D.skills.map(s => `<div class="reveal"><dt>${esc(s.title)}</dt><dd>${s.items.map(i => `<span>${esc(i)}</span>`).join('')}</dd></div>`).join('');
 
-  $('#xpList').innerHTML = D.experience.map(x => `<li class="reveal"><p class="xp__when">${esc(x.period)}<br>${esc(x.place)}</p><div><h3>${esc(x.role)}</h3><p class="xp__org">${esc(x.org)}</p><ul>${li(x.points)}</ul></div></li>`).join('');
+  $('#xpList').innerHTML = D.experience.map(x => `<li class="reveal"><p class="xp__when">${esc(x.period)}<br>${esc(x.place)}</p><div class="${x.photo ? 'xp__body xp__body--photo' : 'xp__body'}"><div><h3>${esc(x.role)}</h3><p class="xp__org">${esc(x.org)}</p><ul>${li(x.points)}</ul></div>${x.photo ? `<figure class="xp__photo"><button data-photo="${x.photo.src}" data-caption="${esc(x.photo.caption)}" aria-label="Enlarge photo: ${esc(x.photo.caption)}"><img src="${x.photo.thumb}" alt="${esc(x.photo.caption)}" loading="lazy" width="480" height="849"></button><figcaption>${esc(x.photo.caption)}</figcaption></figure>` : ''}</div></li>`).join('');
 
   $('#awards').innerHTML = D.achievements.map(a => `<article class="award reveal"><h3>${esc(a.title)}</h3><p>${esc(a.org)}</p><p class="small">${esc(a.note)}</p></article>`).join('');
   $('#certs').innerHTML = D.certifications.map(c => `<li class="reveal"><b>${esc(c.title)}</b><span>${esc(c.org || '')}</span></li>`).join('');
@@ -129,6 +129,8 @@
   document.addEventListener('click', e => {
     const o = e.target.closest('[data-open]'); if (o) { openCase(o.dataset.open); return; }
     if (e.target.closest('[data-close]')) { closeCase(); return; }
+    const ph = e.target.closest('[data-photo]');
+    if (ph) { openLb([{ src: ph.dataset.photo, caption: ph.dataset.caption }], 0); return; }
     const ps = e.target.closest('[data-poster]');
     if (ps) { const p = D.projects.find(x => x.id === ps.dataset.poster); openLb([p.poster], 0); return; }
     const l = e.target.closest('[data-lb]');
