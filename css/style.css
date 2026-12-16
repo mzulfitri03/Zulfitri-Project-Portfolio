@@ -340,3 +340,7 @@ html[data-mode=dark] .feature__media--contain img{background:var(--surface)}
 .hl__fig span{font-size:.88rem;color:var(--muted)}
 .hl__img{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:4px;overflow:hidden;cursor:zoom-in;background:#fff}
 .hl__img img{width:100%;height:auto}
+
+.xp__body--wide{display:grid;gap:1.4rem}
+.xp__body--wide .xp__photo{max-width:640px}
+.xp__body--wide .xp__photo img{aspect-ratio:3/2;object-position:50% 45%}

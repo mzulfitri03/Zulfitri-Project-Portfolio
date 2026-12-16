@@ -236,6 +236,8 @@ window.PORTFOLIO = {
         'Established PROFINET IO communication between PLC, HMI and I/O modules and verified commissioning workflows.',
       ],
       tags: ['TIA Portal', 'S7-1200', 'PROFINET'],
+      photo: img('khtp-siemens-training', 'Siemens SCE training cohort at KHTP Skills Centre, with S7-1200 PLC hardware and Siemens SCE training books'),
+      photoWide: true,
     },
   ],
 
