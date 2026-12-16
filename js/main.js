@@ -15,8 +15,9 @@
 
   $('#xpList').innerHTML = D.experience.map(x => `<li class="reveal"><p class="xp__when">${esc(x.period)}<br>${esc(x.place)}</p><div class="${x.photo ? 'xp__body xp__body--photo' : 'xp__body'}"><div><h3>${esc(x.role)}</h3><p class="xp__org">${esc(x.org)}</p><ul>${li(x.points)}</ul></div>${x.photo ? `<figure class="xp__photo"><button data-photo="${x.photo.src}" data-caption="${esc(x.photo.caption)}" aria-label="Enlarge photo: ${esc(x.photo.caption)}"><img src="${x.photo.thumb}" alt="${esc(x.photo.caption)}" loading="lazy" width="480" height="849"></button><figcaption>${esc(x.photo.caption)}</figcaption></figure>` : ''}</div></li>`).join('');
 
-  $('#awards').innerHTML = D.achievements.map(a => `<article class="award reveal"><h3>${esc(a.title)}</h3><p>${esc(a.org)}</p><p class="small">${esc(a.note)}</p></article>`).join('');
-  $('#certs').innerHTML = D.certifications.map(c => `<li class="reveal"><b>${esc(c.title)}</b><span>${esc(c.org || '')}</span></li>`).join('');
+  const thumbBtn = (g, cls) => `<button class="${cls}" data-photo="${g.src}" data-caption="${esc(g.caption)}" aria-label="Enlarge: ${esc(g.caption)}"><img src="${g.thumb}" alt="${esc(g.caption)}" loading="lazy" width="480" height="340"></button>`;
+  $('#awards').innerHTML = D.achievements.map(a => `<article class="award reveal">${a.image ? thumbBtn(a.image, 'award__img') : ''}<h3>${esc(a.title)}</h3><p>${esc(a.org)}</p><p class="small">${esc(a.note)}</p>${a.project ? `<button class="textlink award__link" data-open="${a.project}">View the project <span>→</span></button>` : ''}</article>`).join('');
+  $('#certs').innerHTML = D.certifications.map(c => `<li class="reveal ${c.image ? 'has-img' : ''}">${c.image ? thumbBtn(c.image, 'cert__img') : ''}<div><b>${esc(c.title)}</b><span>${esc(c.org || '')}</span></div><span class="cert__date">${esc(c.date || '')}</span></li>`).join('');
 
   /* ---------- Projects ---------- */
   const featured = D.projects.filter(p => p.documented === true);

@@ -110,9 +110,9 @@ window.PORTFOLIO = {
       summary: 'An IoT-monitored vertical aquaponics system for small urban spaces, with pH, TDS and temperature sensing and remote monitoring through the Blynk app.',
       tech: ['ESP32', 'STM32F446RE', 'pH / TDS / temp sensors', 'Blynk', 'Arduino IDE', 'C'],
       stats: [
+        { v: 'Second Prize', l: 'INOTEK 2025, Integrated Design Project category' },
         { v: 'Project Manager', l: 'Role in a three-person team' },
         { v: '3', l: 'Water-quality parameters monitored' },
-        { v: '2', l: 'Field interviews with practitioners' },
       ],
       meta: { supervisor: 'Ts. Zarina binti Baharudin Zamani', team: 'Muhammad Akmal Fakhrullah Bin Semail, Mohd Aliff Bin Mohd Nazli, Muhamad Zulfitri Bin Sufian', course: '3 BERR S1' },
       overview: 'Aquaponics pairs fish and plants: fish waste feeds the plants, and the plants clean the water. This project combines it with a vertical growing structure for limited urban space and microcontroller-based automation so the system needs minimal manual work, with key water parameters monitored remotely over IoT.',
@@ -150,7 +150,7 @@ window.PORTFOLIO = {
       results: [
         'Built and exhibited a working vertical aquaponics prototype at INOTEK (booth IDP36), with lettuce growing on the top tier and the sensor electronics mounted on the rack.',
         'Market study: online survey and two practitioner interviews supported the need for automated, space-efficient urban farming.',
-        'Recognition: the resume lists a Gold Award at FTKEK INOTEK (Integration Design Project) Series 2 and 2nd Runner Up at INOTEK 2025.',
+        'Awarded Second Prize in the Integrated Design Project category at the Innovation and Technology Competition (INOTEK) 2025, FTKEK UTeM.',
         'Measured sensor or growth results are not included in the uploaded documents.',
       ],
       limitations: [
@@ -161,7 +161,7 @@ window.PORTFOLIO = {
       listImage: img('aqua-prototype-inotek', 'Working prototype on display at INOTEK (booth IDP36)'),
       listFit: 'portrait',
       chapters: [
-        { t: 'Team and recognition', d: 'The project team with our supervisor, alongside the prototype rack, the INOTEK poster and our certificate.', portrait: true, imgs: [img('aqua-team-supervisor', 'Project team with supervisor Ts. Zarina binti Baharudin Zamani, with the INOTEK poster on the prototype rack and our certificate')] },
+        { t: 'Team and recognition', d: 'The project team with our supervisor, alongside the prototype rack, the INOTEK poster and our certificate. The project won Second Prize in the Integrated Design Project category at INOTEK 2025.', imgs: [img('aqua-team-supervisor', 'Project team with supervisor Ts. Zarina binti Baharudin Zamani, with the INOTEK poster on the prototype rack and our certificate of achievement'), img('cert-inotek-2025-second-prize', 'Certificate of Achievement: Second Prize, Integrated Design Project category, INOTEK 2025')] },
         { t: 'Market study and field research', d: 'Interviews with an IoT hydroponics agripreneur in Muar and an aquaponics practitioner in Kota Bharu, plus an online survey.', imgs: [img('aqua-field-visit-1', 'Field interview at Dimpian Agro Farm, Muar'), img('aqua-field-visit-2', 'Field interview with Abe Peraih, Kota Bharu'), img('aqua-survey-1', 'Online survey results (1/3)'), img('aqua-survey-2', 'Online survey results (2/3)'), img('aqua-survey-3', 'Online survey results (3/3)')] },
         { t: 'System design', d: 'Early concept sketch of the vertical rack, then the system block diagram, hardware and software scope, and the development flow.', imgs: [img('aqua-design-sketch', 'Early concept sketch: rack (iron/plastic) with planting trays, water pipe and wiring, pump, and the aquarium tank at the base'), img('aqua-block-diagram', 'System block diagram: sensors, STM32F446RE, ESP32 Wi-Fi and Blynk'), img('aqua-hardware', 'Hardware scope: ESP32, pH, temperature and TDS sensors'), img('aqua-software', 'Software scope: Arduino IDE and Blynk'), img('aqua-methodology', 'Methodology flowchart')] },
       ],
@@ -189,10 +189,10 @@ window.PORTFOLIO = {
       title: 'AI in Robotics and Manufacturing with Raspberry Pi',
       short: 'AI in Robotics (Raspberry Pi)',
       category: 'AI · Robotics · Certified course',
-      summary: 'Course on applying artificial intelligence in robotics and manufacturing using a Raspberry Pi, certified by the Malaysian Employers Federation (MEF).',
+      summary: 'Ten-day programme (28 Sep – 7 Oct 2026) on applying AI to robotics and manufacturing with a Raspberry Pi, assessed through a group assignment, project work and a written examination.',
       tech: ['Raspberry Pi', 'Python', 'AI'],
-      overview: 'Certificate: Artificial Intelligence in Robotic and Manufacturing with Raspberry Pi Microprocessor, issued by the Malaysian Employers Federation (MEF).',
-      status: 'MEF certified course',
+      overview: 'Certificate of Participation: Artificial Intelligence in Robotics and Manufacturing with Raspberry Pi Microprocessor, Premium Bumi Resources, Melaka.',
+      status: 'Premium Bumi Resources · 2026',
     },
     { id: 'patrolbot', documented: false, title: 'PatrolBot using RaspBot V2', short: 'PatrolBot', category: 'Robotics', tech: ['RaspBot V2', 'Raspberry Pi'] },
     { id: 'ai-game', documented: false, title: 'AI-Based Game Development', short: 'AI Game', category: 'Software · AI', tech: [] },
@@ -234,13 +234,17 @@ window.PORTFOLIO = {
   ],
 
   achievements: [
+    { title: 'Second Prize', org: 'INOTEK 2025 — Innovation and Technology Competition, Integrated Design Project category, FTKEK UTeM', icon: 'trophy',
+      note: 'Project: Efficient Urban Farming through Aqua Automation and Modified Vertical Growing Systems. Awarded to the three-member team with Ts. Zarina binti Baharudin Zamani and Ts. A. Nasoruddin bin Mohammad.',
+      project: 'aquaponics', image: img('cert-inotek-2025-second-prize', 'Certificate of Achievement: Second Prize, Integrated Design Project category, INOTEK 2025') },
     { title: 'Gold Award', org: 'FTKEK INOTEK — Integration Design Project, Series 2', icon: 'medal', note: 'Led the project team.' },
-    { title: '2nd Runner Up', org: 'INOTEK Innovation and Technology Competition 2025', icon: 'trophy', note: 'Led the project team.' },
   ],
 
   certifications: [
-    { title: 'Artificial Intelligence in Robotic and Manufacturing with Raspberry Pi Microprocessor', org: 'Malaysian Employers Federation (MEF)' },
-    { title: 'SIEMENS SCE SIMATIC TIA Portal S7-1200 Basic — System Integration in Automation', org: 'KHTP Skills Centre' },
-    { title: 'Cadence Virtuoso Schematic Editor Course', org: '' },
+    { title: 'Artificial Intelligence in Robotics and Manufacturing with Raspberry Pi Microprocessor', org: 'Premium Bumi Resources · Certificate of Participation', date: '28 Sep – 7 Oct 2026, Melaka',
+      image: img('cert-ai-robotics-raspberry-pi', 'Certificate of Participation: Artificial Intelligence in Robotics and Manufacturing with Raspberry Pi Microprocessor') },
+    { title: 'Cadence Virtuoso Schematic Editor Course — Analog Design Analysis and Simulation Training', org: 'Cadence Academic Network (Cadence Design Systems), at UTeM', date: 'June 2026',
+      image: img('cert-cadence-virtuoso', 'Cadence Virtuoso Schematic Editor Course certificate, Cadence Academic Network') },
+    { title: 'SIEMENS SCE SIMATIC TIA Portal S7-1200 Basic — System Integration in Automation', org: 'KHTP Skills Centre', date: 'Oct – Nov 2026' },
   ],
 };
