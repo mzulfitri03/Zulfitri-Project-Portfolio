@@ -110,7 +110,7 @@ window.PORTFOLIO = {
       summary: 'An IoT-monitored vertical aquaponics system for small urban spaces, with pH, TDS and temperature sensing and remote monitoring through the Blynk app.',
       tech: ['ESP32', 'STM32F446RE', 'pH / TDS / temp sensors', 'Blynk', 'Arduino IDE', 'C'],
       stats: [
-        { v: 'Second Prize', l: 'INOTEK 2025, Integrated Design Project category' },
+        { v: 'Gold Medal', l: 'INOTEK 2025 (Series 2), plus Second Prize in the IDP category' },
         { v: 'Project Manager', l: 'Role in a three-person team' },
         { v: '3', l: 'Water-quality parameters monitored' },
       ],
@@ -150,6 +150,7 @@ window.PORTFOLIO = {
       results: [
         'Built and exhibited a working vertical aquaponics prototype at INOTEK (booth IDP36), with lettuce growing on the top tier and the sensor electronics mounted on the rack.',
         'Market study: online survey and two practitioner interviews supported the need for automated, space-efficient urban farming.',
+        'Awarded a Gold Medal at the Innovation and Technology Competition (INOTEK) 2025, Series 2, FTKEK UTeM.',
         'Awarded Second Prize in the Integrated Design Project category at the Innovation and Technology Competition (INOTEK) 2025, FTKEK UTeM.',
         'Measured sensor or growth results are not included in the uploaded documents.',
       ],
@@ -161,7 +162,7 @@ window.PORTFOLIO = {
       listImage: img('aqua-prototype-inotek', 'Working prototype on display at INOTEK (booth IDP36)'),
       listFit: 'portrait',
       chapters: [
-        { t: 'Team and recognition', d: 'The project team with our supervisor, alongside the prototype rack, the INOTEK poster and our certificate. The project won Second Prize in the Integrated Design Project category at INOTEK 2025.', imgs: [img('aqua-team-supervisor', 'Project team with supervisor Ts. Zarina binti Baharudin Zamani, with the INOTEK poster on the prototype rack and our certificate of achievement'), img('cert-inotek-2025-second-prize', 'Certificate of Achievement: Second Prize, Integrated Design Project category, INOTEK 2025')] },
+        { t: 'Team and recognition', d: 'The project team with our supervisor, alongside the prototype rack, the INOTEK poster and our certificate. The project won a Gold Medal and Second Prize (Integrated Design Project category) at INOTEK 2025.', imgs: [img('aqua-team-supervisor', 'Project team with supervisor Ts. Zarina binti Baharudin Zamani, with the INOTEK poster on the prototype rack and our certificate of achievement'), img('cert-inotek-2025-gold-medal', 'Certificate of Achievement: Gold Medal, INOTEK 2025'), img('cert-inotek-2025-second-prize', 'Certificate of Achievement: Second Prize, Integrated Design Project category, INOTEK 2025')] },
         { t: 'Market study and field research', d: 'Interviews with an IoT hydroponics agripreneur in Muar and an aquaponics practitioner in Kota Bharu, plus an online survey.', imgs: [img('aqua-field-visit-1', 'Field interview at Dimpian Agro Farm, Muar'), img('aqua-field-visit-2', 'Field interview with Abe Peraih, Kota Bharu'), img('aqua-survey-1', 'Online survey results (1/3)'), img('aqua-survey-2', 'Online survey results (2/3)'), img('aqua-survey-3', 'Online survey results (3/3)')] },
         { t: 'System design', d: 'Early concept sketch of the vertical rack, then the system block diagram, hardware and software scope, and the development flow.', imgs: [img('aqua-design-sketch', 'Early concept sketch: rack (iron/plastic) with planting trays, water pipe and wiring, pump, and the aquarium tank at the base'), img('aqua-block-diagram', 'System block diagram: sensors, STM32F446RE, ESP32 Wi-Fi and Blynk'), img('aqua-hardware', 'Hardware scope: ESP32, pH, temperature and TDS sensors'), img('aqua-software', 'Software scope: Arduino IDE and Blynk'), img('aqua-methodology', 'Methodology flowchart')] },
       ],
@@ -234,10 +235,12 @@ window.PORTFOLIO = {
   ],
 
   achievements: [
+    { title: 'Gold Medal', org: 'INOTEK 2025 (Series 2) — Innovation and Technology Competition, Integrated Design Project, FTKEK UTeM', icon: 'medal',
+      note: 'Project: Efficient Urban Farming through Aqua Automation and Modified Vertical Growing Systems. Awarded to the three-member team with Ts. Zarina binti Baharudin Zamani and Ts. A. Nasoruddin bin Mohamad.',
+      project: 'aquaponics', image: img('cert-inotek-2025-gold-medal', 'Certificate of Achievement: Gold Medal, Innovation and Technology Competition (INOTEK) 2025') },
     { title: 'Second Prize', org: 'INOTEK 2025 — Innovation and Technology Competition, Integrated Design Project category, FTKEK UTeM', icon: 'trophy',
       note: 'Project: Efficient Urban Farming through Aqua Automation and Modified Vertical Growing Systems. Awarded to the three-member team with Ts. Zarina binti Baharudin Zamani and Ts. A. Nasoruddin bin Mohammad.',
       project: 'aquaponics', image: img('cert-inotek-2025-second-prize', 'Certificate of Achievement: Second Prize, Integrated Design Project category, INOTEK 2025') },
-    { title: 'Gold Award', org: 'FTKEK INOTEK — Integration Design Project, Series 2', icon: 'medal', note: 'Led the project team.' },
   ],
 
   certifications: [
