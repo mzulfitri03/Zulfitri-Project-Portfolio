@@ -57,9 +57,10 @@ window.PORTFOLIO = {
         'Implement an FSK scheme that embeds data within the inverter switching signal for simultaneous wireless power and data transmission.',
         'Evaluate the talkative CPT system in terms of power transfer efficiency and data transmission accuracy.',
       ],
-      architecture: 'A DC supply feeds a Class-E resonant inverter with an LC impedance-matching network. Power crosses four capacitive coupling plates through a heterogeneous biological tissue model (implant-to-skin distance of about 1–2 mm) to the implant-side load. An embedded PWM-FSK modulator (Arduino Nano 33 BLE) generates the gate signal, switching between f1 and f2 according to the data bit. Output power is limited to about 1 W at 6.78 MHz for safe biomedical operation.',
+      architecture: 'A DC supply feeds a Class-E resonant inverter with an LC impedance-matching network. In the MATLAB Simulink design, power crosses four capacitive coupling plates through a heterogeneous biological tissue model (implant-to-skin distance of about 1–2 mm) to the implant-side load; the hardware prototype connects the inverter to the load without the plates. An embedded PWM-FSK modulator (Arduino Nano 33 BLE) generates the gate signal, switching between f1 and f2 according to the data bit. Output power is limited to about 1 W at 6.78 MHz for safe biomedical operation.',
       components: {
-        hardware: ['Arduino Nano 33 BLE — FSK switching frequencies, data pattern, Class-E gate control', 'Class-E inverter with LC matching network', 'Capacitive coupling plates', 'Keysight oscilloscope — VGS waveforms, FSK switching, ZVS verification', 'DC power supply (12 V input)'],
+        hardware: ['Arduino Nano 33 BLE — FSK switching frequencies, data pattern, Class-E gate control', 'Class-E inverter with LC matching network', 'Keysight oscilloscope — VGS waveforms, FSK switching, ZVS verification', 'DC power supply (12 V input)'],
+        note: { title: 'Simulation circuit vs hardware prototype', text: 'The capacitive coupling plates and the heterogeneous tissue model appear only in the MATLAB Simulink circuit, where they simulate power passing through human skin to the implant. The 1 MHz hardware prototype does not include coupling plates or a tissue phantom: it validates the Class-E inverter and FSK power and data transfer directly at the load. Testing through physical coupling plates and a tissue phantom is not yet done.' },
         software: ['MATLAB Simulink — Class-E inverter, CPT modelling, FSK simulation, efficiency analysis', 'Wokwi — verification of the Arduino FSK signal before hardware', 'Arduino IDE — FSK control code development and upload'],
       },
       process: [
@@ -86,6 +87,7 @@ window.PORTFOLIO = {
       ],
       limitations: [
         'Hardware validation was done on a 1 MHz prototype; the 6.78 MHz system was verified in simulation only. The 6.78 MHz hardware prototype is being built by a PhD student.',
+        'The capacitive coupling plates and tissue model were tested in simulation only; the hardware prototype did not include them.',
         'A complete receiver with envelope detection and real-time bit demodulation is still future work.',
         'Performance across different transmission distances, loads and data rates has not yet been evaluated.',
       ],

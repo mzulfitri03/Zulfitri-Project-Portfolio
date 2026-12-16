@@ -344,3 +344,8 @@ html[data-mode=dark] .feature__media--contain img{background:var(--surface)}
 .xp__body--wide{display:grid;gap:1.4rem}
 .xp__body--wide .xp__photo{max-width:640px}
 .xp__body--wide .xp__photo img{aspect-ratio:3/2;object-position:50% 45%}
+
+/* Highlighted note in a case study */
+.cs__note{margin-top:1.6rem;border:1px solid var(--line-2);border-left:3px solid var(--accent);border-radius:4px;background:var(--surface);padding:1rem 1.2rem}
+.cs__note b{display:block;font:700 .95rem var(--head);color:var(--ink);margin-bottom:.35rem}
+.cs__note p{font-size:.95rem;max-width:72ch}
