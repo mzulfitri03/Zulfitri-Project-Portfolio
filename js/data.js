@@ -98,7 +98,7 @@ window.PORTFOLIO = {
         card: 'Same research area as my supervisor\'s funded project (RM165,100 approved allocation).',
         image: img('cpt-research-grant', 'Approved research project: Integrated Wireless Power and Data Transfer for Implantable Biomedical Devices through Heterogeneous Tissue Phantom. Lead researcher Ts. Dr. Yusmarnita binti Yusop; allocation RM165,100'),
       },
-      poster: img('cpt-inotek-poster', 'INOTEK competition poster (booth HIT22): Talkative Power Communication for Wireless CPT in Biomedical Applications'),
+      poster: Object.assign(img('cpt-inotek-poster', 'INOTEK competition poster (booth HIT22): Talkative Power Communication for Wireless CPT in Biomedical Applications'), { note: 'Summarises the objectives, methodology, simulation and experimental results, novelty and commercial potential.' }),
       lead: img('cpt-lab-setup', 'Experimental validation setup: oscilloscopes, DC supply, laptop and breadboard prototype'),
       listImage: img('cpt-bench-photo', 'FYP test bench used for FSK power and data validation'),
       chapters: [
@@ -167,6 +167,7 @@ window.PORTFOLIO = {
         'Measured sensor readings and plant-growth results are not yet included on this page.',
         'Nitrate and ammonia, which practitioners highlighted as important, are not measured directly; TDS is used as a nutrient indicator.',
       ],
+      poster: Object.assign(img('aqua-inotek-poster', 'INOTEK 2025 poster: Efficient Urban Farming through Aqua Automation & Modified Vertical Growing Systems (IDP, Sem 2024-2025)'), { note: 'Summarises the product features, objectives, block diagram, labelled prototype, monitoring app and OLED display, crop and fish results, novelty and commercial potential.' }),
       lead: img('aqua-prototype-inotek', 'Working prototype on display at INOTEK (booth IDP36)'),
       listImage: img('aqua-prototype-inotek', 'Working prototype on display at INOTEK (booth IDP36)'),
       listFit: 'portrait',

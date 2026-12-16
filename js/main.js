@@ -91,7 +91,7 @@
       ${sec('Challenges &amp; solutions', `<dl class="cc">${p.challenges.map(c => `<div><dt><small>Challenge</small>${esc(c.c)}</dt><dd><small>Solution</small>${esc(c.s)}</dd></div>`).join('')}</dl>`)}
       ${sec('Outcomes', `<ul>${li(p.results)}</ul>`)}
       ${sec('Limitations', `<ul>${li(p.limitations)}</ul>`)}
-      ${p.poster ? sec('Poster', `<div class="poster"><button data-lb="case" data-idx="${posterIdx}" aria-label="Enlarge poster"><img src="${p.poster.thumb}" alt="${esc(p.poster.caption)}" loading="lazy"></button><div><p>${esc(p.poster.caption)}.</p><p class="small" style="margin-top:.6rem">Summarises the objectives, methodology, simulation and experimental results, novelty and commercial potential.</p><button class="textlink" style="margin-top:1.2rem" data-lb="case" data-idx="${posterIdx}">Open full poster <span>→</span></button></div></div>`) : ''}
+      ${p.poster ? sec('Poster', `<div class="poster"><button data-lb="case" data-idx="${posterIdx}" aria-label="Enlarge poster"><img src="${p.poster.thumb}" alt="${esc(p.poster.caption)}" loading="lazy"></button><div><p>${esc(p.poster.caption)}.</p><p class="small" style="margin-top:.6rem">${esc(p.poster.note || '')}</p><button class="textlink" style="margin-top:1.2rem" data-lb="case" data-idx="${posterIdx}">Open full poster <span>→</span></button></div></div>`) : ''}
       <div class="wrap cs__next">
         <button class="textlink" data-close>← Back to all projects</button>
         ${next && next !== p ? `<button class="textlink" data-open="${next.id}">Next project: ${esc(next.short)} <span>→</span></button>` : ''}
