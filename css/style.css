@@ -308,3 +308,7 @@ html[data-mode=dark] .feature__media--contain img{background:var(--surface)}
 /* Portrait project photo in feature list */
 .feature__media--portrait{max-width:520px;justify-self:center;width:100%}
 .feature__media--portrait img{aspect-ratio:4/5;object-fit:cover;object-position:50% 35%}
+
+/* Single portrait photo in a case-study chapter */
+.figs--portrait{max-width:460px}
+.figs--portrait .fig img{aspect-ratio:3/4;object-fit:cover;object-position:50% 60%}

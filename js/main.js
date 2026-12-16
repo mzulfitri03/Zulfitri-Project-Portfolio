@@ -62,7 +62,7 @@
     let n = 1; // index into imgs (0 = lead)
     const meta = Object.entries(p.meta || {}).map(([k, v]) => `<div><dt>${esc({ supervisor: 'Supervisor', cosupervisor: 'Co-supervisor', faculty: 'Faculty', team: 'Team', course: 'Course' }[k] || k)}</dt><dd>${esc(v)}</dd></div>`).join('');
     const chapters = (p.chapters || []).map(c => {
-      const html = `<div class="cs__chap"><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><div class="figs ${c.imgs.length === 1 ? 'figs--one' : ''}">${c.imgs.map(g => fig(g, 'case', n++)).join('')}</div></div>`;
+      const html = `<div class="cs__chap"><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><div class="figs ${c.imgs.length === 1 ? 'figs--one' : ''} ${c.portrait ? 'figs--portrait' : ''}">${c.imgs.map(g => fig(g, 'case', n++)).join('')}</div></div>`;
       return html;
     }).join('');
     const posterIdx = imgs.length - 1;
