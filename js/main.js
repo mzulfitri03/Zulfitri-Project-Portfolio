@@ -46,7 +46,7 @@
   $('#otherList').innerHTML = others.map(p => {
     const desc = p.summary || '';
     const st = p.status || 'Write-up in progress';
-    return `<li class="reveal"><div><h4>${esc(p.title)}</h4><p class="small">${esc(p.category)}</p></div><div class="other__mid">${desc ? `<p>${esc(desc)}</p>` : ''}${p.image ? `<button class="other__img" data-photo="${p.image.src}" data-caption="${esc(p.image.caption)}" aria-label="Enlarge: ${esc(p.image.caption)}"><img src="${p.image.thumb}" alt="${esc(p.image.caption)}" loading="lazy" width="560" height="318"></button>` : ''}</div><p class="st">${esc(st)}</p></li>`;
+    return `<li class="reveal"><div><h4>${esc(p.title)}</h4><p class="small">${esc(p.category)}</p></div><div class="other__mid">${desc ? `<p>${esc(desc)}</p>` : ''}${p.image ? `<button class="other__img" data-photo="${p.image.src}" data-caption="${esc(p.image.caption)}" aria-label="Enlarge: ${esc(p.image.caption)}"><img src="${p.image.thumb}" alt="${esc(p.image.caption)}" loading="lazy" width="560" height="318"></button>` : ''}${p.images ? `<div class="other__gallery">${p.images.map((g, i) => `<figure><button data-oset="${p.id}" data-idx="${i}" aria-label="Enlarge: ${esc(g.caption)}"><img src="${g.thumb}" alt="${esc(g.caption)}" loading="lazy"></button><figcaption>${esc(g.caption)}</figcaption></figure>`).join('')}</div>` : ''}</div><p class="st">${esc(st)}</p></li>`;
   }).join('');
 
   /* ---------- Case study view ---------- */
@@ -132,6 +132,8 @@
   document.addEventListener('click', e => {
     const o = e.target.closest('[data-open]'); if (o) { openCase(o.dataset.open); return; }
     if (e.target.closest('[data-close]')) { closeCase(); return; }
+    const os = e.target.closest('[data-oset]');
+    if (os) { const p = D.projects.find(x => x.id === os.dataset.oset); openLb(p.images.map(g => ({ src: g.src, caption: g.caption })), +os.dataset.idx); return; }
     const ph = e.target.closest('[data-photo]');
     if (ph) { openLb([{ src: ph.dataset.photo, caption: ph.dataset.caption }], 0); return; }
     const ps = e.target.closest('[data-poster]');

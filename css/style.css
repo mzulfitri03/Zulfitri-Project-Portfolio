@@ -357,3 +357,9 @@ html[data-mode=dark] .feature__media--contain img{background:var(--surface)}
 .other__img img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s ease}
 .other__img:hover img{transform:scale(1.04)}
 .other__list li{align-items:start}
+
+.other__gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:.9rem;margin-top:1rem}
+.other__gallery button{display:block;width:100%;padding:0;border:1px solid var(--line-2);border-radius:4px;overflow:hidden;cursor:zoom-in;background:var(--surface)}
+.other__gallery img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:transform .4s ease}
+.other__gallery button:hover img{transform:scale(1.04)}
+.other__gallery figcaption{font-size:.76rem;color:var(--muted);line-height:1.4;margin-top:.4rem}

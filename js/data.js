@@ -186,7 +186,7 @@ window.PORTFOLIO = {
       short: 'PLC Automation (TIA Portal)',
       category: 'Industrial Automation · Training',
       year: '2026',
-      summary: 'PLC and HMI programming on Siemens S7-1200 with TIA Portal at the KHTP Skills Centre, using LAD and FBD logic and PROFINET IO.',
+      summary: 'PLC and HMI programming on Siemens S7-1200 with TIA Portal at the KHTP Skills Centre, using LAD and FBD logic and PROFINET IO. Hands-on work also included an electro-pneumatic kit and a robot teach pendant.',
       tech: ['Siemens TIA Portal', 'S7-1200', 'WinCC HMI', 'LAD / FBD', 'PROFINET IO', 'Factory I/O'],
       overview: 'Hands-on industrial automation training at Kulim Hi-Tech Park (KHTP) Skills Centre, October–November 2026.',
       contributions: [
@@ -195,6 +195,13 @@ window.PORTFOLIO = {
         'Set up PROFINET IO communication between PLC, HMI and I/O modules, and verified sensor-actuator integration and commissioning workflows.',
       ],
       status: 'KHTP Skills Centre · Oct–Nov 2026',
+      images: [
+        img('tia-ladder-program', 'TIA Portal ladder program: start/stop latch for auto mode, TON timers (3 s and 6 s) sequencing outputs PH1 to PH3, and a TOF timer for the buzzer'),
+        img('tia-plc-hmi-conveyor', 'S7-1200 PLC trainer with SIMATIC HMI panel, wired to a conveyor sorting model with sensors'),
+        img('tia-electro-pneumatic-kit', 'Electro-pneumatic training kit: solenoid valves, cylinder, relay, start/stop buttons and 24 V supply'),
+        img('tia-robot-teach-pendant', 'Industrial robot teach pendant showing a taught motion program'),
+        img('tia-sce-course-book', 'Siemens SCE TIA-MICRO1 course book: SIMATIC S7-1200 Basic Course'),
+      ],
     },
     {
       id: 'ai-robotics',
