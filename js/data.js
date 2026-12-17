@@ -207,7 +207,7 @@ window.PORTFOLIO = {
       overview: 'Certificate of Participation: Artificial Intelligence in Robotics and Manufacturing with Raspberry Pi Microprocessor, Premium Bumi Resources, Melaka.',
       status: 'Premium Bumi Resources · 2026',
     },
-    { id: 'patrolbot', documented: false, title: 'PatrolBot using RaspBot V2', short: 'PatrolBot', category: 'Robotics', tech: ['RaspBot V2', 'Raspberry Pi'], status: 'AI in Robotics programme · 2026' },
+    { id: 'patrolbot', documented: false, title: 'PatrolBot using RaspBot V2', short: 'PatrolBot', category: 'Robotics', tech: ['RaspBot V2', 'Raspberry Pi'], status: 'AI in Robotics programme · 2026', image: img('patrolbot-raspbot-v2', 'PatrolBot on a RaspBot V2 (Raspberry Pi, camera, mecanum wheels) on its black-tape patrol track') },
     { id: 'ai-game', documented: false, title: 'AI-Based Game Development', short: 'AI Game', category: 'Software · AI', tech: [], status: 'AI in Robotics programme · 2026' },
     { id: 'ai-website', documented: false, title: 'AI Website Development', short: 'AI Website', category: 'Web · AI', tech: [], status: 'AI in Robotics programme · 2026' },
   ],
